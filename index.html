@@ -86,11 +86,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:3px
 @media(max-width:760px){.reel{height:auto;min-height:0;aspect-ratio:1/1}.card{position:relative;width:100%}.shot{max-width:70%}}
 </style>
 <div class="reel" id="reel">
-<img class="on" src="lux.jpg" alt="Plan tiré du film LUX* x SALT of Palmar : un chef en cuisine">
+<img class="on" src="gaelle.jpg" alt="Plan tiré du clip Ti enn rev de Gaëlle">
 <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i>
 <div class="rec"><b></b><span>REC</span><span id="tc">00:00:00:00</span></div>
 <div class="fmt">4K · 25P</div>
-<div class="shot" id="shot">LUX* x SALT of Palmar<small>Film de marque</small></div>
+<div class="shot" id="shot">Gaëlle<small>Clip musical</small></div>
 </div>
 </div>
 <div class="card">
@@ -126,7 +126,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:3px
 .sub:first-of-type{margin-top:0}
 .grid{display:grid;gap:20px}
 .g1{grid-template-columns:minmax(0,2fr) minmax(0,2fr) minmax(0,1fr)}
-.g2{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+[hidden]{display:none!important}
 .tile{margin:0;text-decoration:none;display:block}
 .ph{position:relative;overflow:hidden;background:#000}
 .g1 .ph{height:clamp(220px,25vw,340px)}
@@ -140,15 +141,13 @@ a.tile:hover .ph img{transform:scale(1.04)}
 .tile b{display:block;font-size:18px;font-weight:700;margin-top:4px}
 .tile figcaption span:last-child{display:block;color:var(--s);font-size:15px;margin-top:4px}
 .note{margin:36px 0 0;color:var(--s);font-size:15px}
-@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.g1{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g1>:first-child,.g2>:first-child{grid-column:1/-1}}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.g1{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.g1>:first-child{grid-column:1/-1}}
 @media(max-width:600px){.g1,.g2{grid-template-columns:minmax(0,1fr)}.g1 .ph{height:auto;aspect-ratio:16/9}.g1 .tall .ph{aspect-ratio:4/5}}
 </style>
 <div class="in">
-<div class="head"><h2>Projets réalisés</h2><p>Images tirées de vidéos tournées et montées par moi. Les vidéos complètes vous sont envoyées sur demande, par WhatsApp ou par e-mail.</p></div>
-<h3 class="sub">Marques et événements</h3>
-<div class="grid g1" id="g-marques"></div>
-<h3 class="sub">Clips et artistes</h3>
-<div class="grid g2" id="g-clips"></div>
+<div class="head"><h2>Projets réalisés</h2><p>Vidéos tournées et montées par moi. Cliquez sur le bouton rouge pour lancer la vidéo.</p></div>
+<div class="grid g2" id="g-projets"></div>
+<p class="note">D'autres projets, marques, événements et clips, arrivent bientôt sur le site. En attendant, je vous les montre sur demande, par WhatsApp ou par e-mail.</p>
 </div>
 </section>
 
@@ -227,11 +226,11 @@ a.tile:hover .ph img{transform:scale(1.04)}
 <div class="head"><h2>Comment ça se passe</h2><p>Six étapes simples, du premier message à la vidéo finale. Vous savez à chaque moment où en est votre projet.</p></div>
 <div class="strip"><div class="frames">
 <div><em>1</em><h3>Le brief</h3><p>Vous m'envoyez votre brief par WhatsApp ou par e-mail : objectif, type de vidéo, lieu, date et informations utiles.</p></div>
-<div><em>2</em><h3>Le devis</h3><p>Je vous confirme le format, le forfait et le prix sous 24h. Pour les projets sur devis, un acompte de 50 % réserve la date.</p></div>
-<div><em>3</em><h3>Le tournage</h3><p>J'arrive avec tout le matériel nécessaire. De 30 minutes à 2 heures sur place, selon le forfait choisi.</p></div>
-<div><em>4</em><h3>Le montage</h3><p>Étalonnage, musique, textes et effets, selon le forfait choisi.</p></div>
-<div><em>5</em><h3>La première version</h3><p>Montage réalisé sous 3 à 5 jours ouvrés après le tournage, envoyé après règlement de la facture.</p></div>
-<div><em>6</em><h3>Les corrections</h3><p>Vous regroupez vos retours dans une seule liste par série. Le nombre de séries incluses dépend du forfait.</p></div>
+<div><em>2</em><h3>Le devis</h3><p>Je vous envoie une proposition claire sous 24h : le format, le prix et la date du tournage.</p></div>
+<div><em>3</em><h3>Le tournage</h3><p>J'arrive avec tout le matériel nécessaire : caméra, lumières et micros. Je vous guide pendant le tournage.</p></div>
+<div><em>4</em><h3>Le montage</h3><p>Étalonnage, musique, textes et effets : je donne à votre vidéo son rythme et son style.</p></div>
+<div><em>5</em><h3>La première version</h3><p>Vous recevez une première version sous 3 à 5 jours ouvrés après le tournage.</p></div>
+<div><em>6</em><h3>Les corrections</h3><p>Vous m'envoyez vos retours en une seule liste, j'ajuste, et je vous livre la version finale.</p></div>
 </div></div>
 </div>
 </section>
@@ -258,7 +257,7 @@ a.tile:hover .ph img{transform:scale(1.04)}
 <p>Selon le projet, je peux prendre en charge chaque étape : conception de l'idée, écriture du script, tournage, lumière, son et montage. Vous gardez <strong>un seul interlocuteur</strong> : moi.</p>
 <p>Ce qui m'inspire : les clips et le cinéma. J'aime les transformations, les rythmes qui accrochent et les images qui ont du caractère, même sur une vidéo de 30 secondes.</p>
 <div class="pts">
-<div><b>Maurice et ailleurs</b><span>Basé à Petit Raffray, je me déplace partout, à Maurice comme à l'étranger.</span></div>
+<div><b>Maurice et ailleurs</b><span>Basé à l'île Maurice, disponible aussi pour des tournages à l'étranger.</span></div>
 <div><b>De A à Z</b><span>De l'idée au montage final : script, tournage, son et lumière.</span></div>
 <div><b>Pensé pour les réseaux</b><span>Instagram, TikTok et Facebook : des formats et des rythmes adaptés à chaque plateforme.</span></div>
 </div>
@@ -293,7 +292,6 @@ a.tile:hover .ph img{transform:scale(1.04)}
 <dl>
 <dt>MAIL</dt><dd><a href="mailto:contact@ugopieronne.com">contact@ugopieronne.com</a></dd>
 <dt>WHATSAPP</dt><dd><a href="https://wa.me/23059735378" target="_blank" rel="noopener">(+230) 5973 5378</a></dd>
-<dt>ADRESSE</dt><dd>Mont Pascal, Petit Raffray, Maurice</dd>
 </dl>
 <div class="cta"><a class="btn" href="https://wa.me/23059735378" target="_blank" rel="noopener">Écrire sur WhatsApp</a><a class="btn ghost" href="mailto:contact@ugopieronne.com">Envoyer un e-mail</a></div>
 </div>
@@ -303,6 +301,20 @@ a.tile:hover .ph img{transform:scale(1.04)}
 </div>
 </div>
 </section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
+<style>
+.lb{position:fixed;inset:0;z-index:60;background:rgba(12,12,14,.94);display:none;align-items:center;justify-content:center;padding:clamp(56px,6vw,72px) clamp(12px,4vw,48px) clamp(12px,4vw,48px)}
+.lb.on{display:flex}
+.lb .box{position:relative;width:min(1120px,100%);aspect-ratio:16/9;max-height:82vh;background:#000}
+.lb .box.v{aspect-ratio:9/16;width:auto;height:82vh;max-width:100%}
+.lb iframe,.lb video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.lb .x{position:absolute;top:12px;right:max(12px,env(safe-area-inset-right,0px));width:48px;height:48px;border:0;background:var(--r);color:#fff;font:700 26px/1 Montserrat,Arial,sans-serif;cursor:pointer}
+.lb .x:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<button class="x" id="lbx" type="button" aria-label="Fermer la vidéo">×</button>
+<div class="box" id="lbbox"></div>
+</div>
 
 <footer class="foot">
 <style>
@@ -316,31 +328,55 @@ a.tile:hover .ph img{transform:scale(1.04)}
 
 <script>
 {
-/* Pour ajouter un projet : copie une ligne, change l'image, les textes,
-   et colle le lien YouTube ou Vimeo dans video (le bouton lecture apparaît tout seul). */
+/* Pour ajouter un projet : copie une ligne, change l'image et les textes.
+   Dans video, mets : un lien YouTube (la vidéo se lit dans la page),
+   un lien Instagram ou TikTok (s'ouvre dans l'appli), ou le nom d'un fichier .mp4 envoyé sur GitHub.
+   Le bouton lecture rouge apparaît tout seul. */
 const PROJETS = [
-  {groupe:'marques', img:'lux.jpg',         cat:'Film de marque',        nom:'LUX* x SALT of Palmar',           txt:'Circle of Care : interviews, cuisine, spa et plage.', video:''},
-  {groupe:'marques', img:'brightfield.jpg', cat:'Événement',             nom:'Brightfield International School', txt:'Graduation Ceremony : la remise des diplômes.',       video:''},
-  {groupe:'marques', img:'oxyzen.jpg',      cat:'Vidéo réseaux sociaux', nom:'Oxy-zen',                          txt:'Massage et témoignage client, au format vertical.',  video:'', vertical:true},
-  {groupe:'clips',   img:'gaelle.jpg',      cat:'Clip musical',          nom:'Gaëlle',                           txt:'Ti enn rev',                                          video:''},
-  {groupe:'clips',   img:'starboy.jpg',     cat:'Clip musical',          nom:'Starboy',                          txt:'Bonto',                                               video:''},
-  /* Shania, Let's Do It Baby : à remettre quand le clip sera sorti */
-  {groupe:'clips',   img:'emilie.jpg',      cat:'Film',                  nom:'Émilie & Émilia',                  txt:'Tournage en extérieur, lumière naturelle.',           video:''},
+  {img:'gaelle.jpg',      cat:'Clip musical', nom:'Gaëlle',                           txt:'Ti enn rev',                                   video:'https://www.youtube.com/watch?v=xJouloWp5c0'},
+  {img:'starboy.jpg',     cat:'Clip musical', nom:'Starboy',                          txt:'Bonto',                                        video:''},
+  {img:'brightfield.jpg', cat:'Événement',    nom:'Brightfield International School', txt:'Graduation Ceremony : la remise des diplômes.', video:''},
+  {img:'emilie.jpg',      cat:'Film',         nom:'Émilie & Émilia',                  txt:'Tournage en extérieur, lumière naturelle.',    video:'emilie-emilia.mp4'},
+  /* À remettre plus tard (image déjà prête) :
+     {img:'oxyzen.jpg', cat:'Vidéo réseaux sociaux', nom:'Oxy-zen', txt:'Massage et témoignage client, au format vertical.', video:''}  : terminé, dès que la vidéo est postée
+     {img:'lux.jpg', cat:'Film de marque', nom:'LUX* x SALT of Palmar', txt:'Circle of Care : interviews, cuisine, spa et plage.', video:''}  : projet interne, seulement avec l'accord de LUX
+     Shania, Let's Do It Baby : projet abandonné, ne pas remettre */
 ];
 /* Les plans qui défilent dans le viseur, en haut du site */
-const BANDE_DEMO = ['lux.jpg','gaelle.jpg','starboy.jpg','brightfield.jpg','emilie.jpg'];
+const BANDE_DEMO = ['gaelle.jpg','starboy.jpg','brightfield.jpg','emilie.jpg'];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const tile = p => {
+const tile = (p, i) => {
   const inner = `<div class="ph"><img src="${esc(p.img)}" alt="${esc(p.nom)} : ${esc(p.txt)}" loading="lazy">${p.video ? '<span class="play" aria-hidden="true"></span>' : ''}</div>`
     + `<figcaption><span class="cat">${esc(p.cat)}</span><b>${esc(p.nom)}</b><span>${esc(p.txt)}</span></figcaption>`;
   const cls = 'tile' + (p.vertical ? ' tall' : '');
   return p.video
-    ? `<a class="${cls}" href="${esc(p.video)}" target="_blank" rel="noopener"><figure style="margin:0">${inner}</figure></a>`
+    ? `<a class="${cls}" data-i="${i}" href="${esc(p.video)}" target="_blank" rel="noopener"><figure style="margin:0">${inner}</figure></a>`
     : `<figure class="${cls}">${inner}</figure>`;
 };
-document.getElementById('g-marques').innerHTML = PROJETS.filter(p => p.groupe === 'marques').map(tile).join('');
-document.getElementById('g-clips').innerHTML = PROJETS.filter(p => p.groupe === 'clips').map(tile).join('');
+document.getElementById('g-projets').innerHTML = PROJETS.map(tile).join('');
+
+const lb = document.getElementById('lb'), box = document.getElementById('lbbox'), lbx = document.getElementById('lbx');
+const ytId = u => { const m = String(u).match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/); return m ? m[1] : null; };
+let lastFocus = null;
+const closeLb = () => { lb.classList.remove('on'); box.innerHTML = ''; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); };
+const openLb = p => {
+  const id = ytId(p.video);
+  if (id) box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${esc(p.nom)}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  else if (/\.mp4(\?|$)/i.test(p.video)) box.innerHTML = `<video src="${esc(p.video)}" poster="${esc(p.img)}" controls autoplay playsinline></video>`;
+  else return false;
+  box.className = 'box' + (p.vertical ? ' v' : '');
+  lastFocus = document.activeElement;
+  lb.classList.add('on'); document.body.style.overflow = 'hidden'; lbx.focus();
+  return true;
+};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.tile[data-i]');
+  if (a && openLb(PROJETS[+a.dataset.i])) e.preventDefault();
+});
+lbx.addEventListener('click', closeLb);
+lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('on')) closeLb(); });
 
 const yr = document.getElementById('yr');
 yr.textContent = new Date().getFullYear();
