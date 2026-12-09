@@ -63,7 +63,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @keyframes bob{50%{transform:translateY(5px)}}
 @media(max-width:600px){.top a span{display:none}.badges span{font-size:14px}}
 </style>
-<video class="bg" id="bg" autoplay muted playsinline preload="auto" poster="emilie.jpg" aria-hidden="true"><source src="emilie-emilia.mp4#t=24.5" type="video/mp4"></video>
+<video class="bg" id="bg" autoplay muted loop playsinline preload="auto" poster="hero-mix.jpg" aria-hidden="true"><source src="hero-mix.mp4" type="video/mp4"></video>
 <div class="top"><a href="#top" aria-label="Accueil"><img src="logo.png" alt="UP, Ugo Pieronne" width="43" height="26"></a><a href="https://wa.me/23059735378" target="_blank" rel="noopener"><span>Contact</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 <div>
 <span class="label">Ugo Pieronne · Vidéaste</span>
@@ -140,11 +140,12 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:translate
 .track{display:flex;gap:18px;width:max-content;animation:slide 90s linear infinite}
 .track.rev{animation-direction:reverse;animation-duration:105s}
 .marq+.marq{margin-top:16px}
-.track span{display:flex;flex-direction:column;justify-content:center;min-width:280px;padding:26px 30px;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:var(--card);white-space:nowrap}
+.track span{display:flex;flex-direction:column;justify-content:center;min-width:280px;min-height:136px;padding:24px 30px;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:var(--card);white-space:nowrap}
 .track b{font-family:var(--wide);font-stretch:125%;font-weight:800;font-size:18px;text-transform:uppercase;line-height:1.15}
 .track i{font-style:normal;color:var(--mute);font-size:15px;margin-top:6px}
 .track span.lg{align-items:flex-start}
-.track span.lg img{height:40px;width:auto;max-width:210px;object-fit:contain}
+.track span.lg img{height:58px;width:auto;max-width:190px;object-fit:contain;object-position:left center}
+.track span.lg i{margin-top:10px}
 @keyframes slide{to{transform:translateX(calc(-50% - 9px))}}
 @media (prefers-reduced-motion:reduce){.track{width:auto;flex-wrap:wrap;padding:0 max(5vw,18px)}.track span:nth-child(n+16){display:none}.marq{-webkit-mask-image:none;mask-image:none}.marq+.marq{display:none}}
 </style>
@@ -234,18 +235,38 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:translate
    Dans video, mets : un lien YouTube (la vidéo se lit dans la page),
    un lien Instagram ou TikTok (s'ouvre dans l'appli), ou le nom d'un fichier .mp4 envoyé sur GitHub. */
 const PROJETS = [
-  {img:'gaelle.jpg',      nom:'Gaëlle',                           txt:'Ti enn rev',          video:'https://www.youtube.com/watch?v=xJouloWp5c0'},
-  {img:'emilie.jpg',      nom:'Émilie & Émilia',                  txt:'Film',                video:'emilie-emilia.mp4'},
-  {img:'starboy.jpg',     nom:'Starboy',                          txt:'Bonto',               video:''},
-  {img:'oxyzen.jpg',      nom:'Oxy-zen',                          txt:'Témoignage client',   video:'', vertical:true},
-  {img:'brightfield.jpg', nom:'Brightfield International School', txt:'Graduation Ceremony', video:''},
-  /* À remettre plus tard : LUX* x SALT of Palmar (projet interne, seulement avec leur accord). Shania : projet abandonné. */
+  {img:'gaelle.jpg',      nom:'Gaëlle',                           txt:'Ti enn rev',                video:'https://www.youtube.com/watch?v=xJouloWp5c0'},
+  {img:'emilie.jpg',      nom:'Émilie & Émilia',                  txt:'Film',                      video:'emilie-emilia.mp4'},
+  {img:'starboy.jpg',     nom:'Starboy',                          txt:'Bonto',                     video:''},
+  {img:'shania.jpg',      nom:'Shania',                           txt:"Let's do it",               video:'https://www.instagram.com/p/DdZBvVYAYzT/'},
+  {img:'dre.jpg',         nom:'Dre & the Kitchen',                txt:'x Underrated Studio',       video:'https://www.instagram.com/p/DgpmGJuTZ6P/'},
+  {img:'oxyzen.jpg',      nom:'Oxy-zen',                          txt:'Témoignage client',         video:'oxyzen.mp4', vertical:true},
+  {img:'matindore.jpg',   nom:'Le Matin Doré',                    txt:'Chef privé et brunch',      video:'https://www.instagram.com/p/Dgm_3KYIsgA/'},
+  {img:'mynails.jpg',     nom:'My Nails Port Louis',              txt:'Avec Buzz & Bloom',         video:'https://www.instagram.com/p/DgaOK1SIGE7/'},
+  {img:'enchanted.jpg',   nom:'Enchanted Gifting',                txt:'Avec Buzz & Bloom',         video:'https://www.instagram.com/p/DgPoXKKHIR9/'},
+  {img:'brightfield.jpg', nom:'Brightfield International School', txt:'Graduation Ceremony',       video:''},
+  /* À ajouter dès qu'il y a une image de couverture : Emma Thérèse (https://www.tiktok.com/@iamemmatherese/video/7600050500901342484)
+     et A'mazing Nails (https://www.tiktok.com/@amazingnailsofficiel/video/7535815026792434949). LUX* x SALT : projet interne, seulement avec leur accord. */
 ];
 /* Les clients qui défilent dans « Ils m'ont fait confiance » : [nom, activité]
    Pour afficher un logo à la place du nom : [nom, activité, 'logo-fichier.png'] (logo blanc sur fond transparent) */
-const CLIENTS = [['LUX* x SALT of Palmar','Hôtel'],['Starboy','Chanteur'],['Emma Thérèse','Créatrice de contenu'],['Dre & the Kitchen','Restaurant'],['Brightfield International School','École internationale'],['HoneyBlue Agency','Agence de communication'],['Buzz & Bloom Agency','Agence de communication'],['Mauritius Tennis Academy','Académie de tennis'],['Le Matin Doré','Concept brunch'],['Oxygen Fitness','Salle de sport'],['O2 Padel Pro','Terrains de padel'],["A'mazing Nails",'Onglerie'],['Oxy-zen','Massage et bien-être'],['Gaëlle','Chanteuse'],['Shania','Artiste']];
-/* Le passage du film Émilie & Émilia qui tourne en fond (en secondes) */
-const FOND = {debut: 24.5, fin: 44.5};
+const CLIENTS = [
+  ['Brightfield International School','École internationale','logo-brightfield.png'],
+  ['Starboy','Chanteur'],
+  ['Buzz & Bloom Agency','Agence de communication','logo-buzzbloom.png'],
+  ['Mauritius Tennis Academy','Académie de tennis','logo-mta.png'],
+  ['Dre & the Kitchen','Restaurant'],
+  ['Le Matin Doré','Chef privé et brunch','logo-matindore.png'],
+  ['LUX* x SALT of Palmar','Hôtel'],
+  ['O2 Padel Pro','Terrains de padel','logo-o2padelpro.png'],
+  ['Emma Thérèse','Créatrice de contenu','logo-emma.png'],
+  ["A'mazing Nails",'Onglerie','logo-amazingnails.png'],
+  ['Gaëlle','Chanteuse'],
+  ['Oxygen Fitness','Oxygen Fitness · salle de sport','logo-oxygen.png'],
+  ['HoneyBlue Agency','Agence de communication','logo-honeyblue.png'],
+  ['Oxy-zen','Massage et bien-être'],
+  ['Shania','Artiste']
+];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PLAY = '<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M7 4.5v15l12.5-7.5L7 4.5Z"/></svg></span>';
@@ -276,12 +297,8 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 const lb = document.getElementById('lb'), box = document.getElementById('lbbox'), lbx = document.getElementById('lbx');
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bg = document.getElementById('bg');
-const restart = () => { try { bg.currentTime = FOND.debut; } catch (e) {} };
 const go = () => { if (!reduce && !lb.classList.contains('on')) { const p = bg.play(); if (p && p.catch) p.catch(() => {}); } };
-bg.addEventListener('loadedmetadata', restart);
-bg.addEventListener('timeupdate', () => { if (bg.currentTime >= FOND.fin - 0.15 || bg.currentTime < FOND.debut - 1) { restart(); go(); } });
-bg.addEventListener('ended', () => { restart(); go(); });
-bg.addEventListener('pause', () => { if (bg.currentTime >= FOND.fin - 0.6) { restart(); go(); } });
+bg.addEventListener('ended', go);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) go(); });
 if (reduce) { bg.removeAttribute('autoplay'); bg.pause(); } else go();
 
