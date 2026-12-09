@@ -130,7 +130,12 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:3px
 [hidden]{display:none!important}
 .tile{margin:0;text-decoration:none;display:block}
 .ph{position:relative;overflow:hidden;background:#000}
-.g1 .ph{height:clamp(220px,25vw,340px)}
+.g1 .ph{height:clamp(200px,23vw,320px)}
+.tall .ph img{object-position:50% 30%}
+.more .ph{display:grid;place-items:center;background:var(--g3);text-align:center;padding:20px}
+.more p{margin:0}
+.more b{display:block;font-size:19px;font-weight:800;line-height:1.25}
+.more span{display:block;color:var(--s);font-size:14px;line-height:1.5;margin-top:10px}
 .g2 .ph{aspect-ratio:16/9}
 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 a.tile:hover .ph img{transform:scale(1.04)}
@@ -141,13 +146,12 @@ a.tile:hover .ph img{transform:scale(1.04)}
 .tile b{display:block;font-size:18px;font-weight:700;margin-top:4px}
 .tile figcaption span:last-child{display:block;color:var(--s);font-size:15px;margin-top:4px}
 .note{margin:36px 0 0;color:var(--s);font-size:15px}
-@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.g1{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.g1>:first-child{grid-column:1/-1}}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.g1{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.g1,.g2{grid-template-columns:minmax(0,1fr)}.g1 .ph{height:auto;aspect-ratio:16/9}.g1 .tall .ph{aspect-ratio:4/5}}
 </style>
 <div class="in">
 <div class="head"><h2>Projets réalisés</h2><p>Vidéos tournées et montées par moi. Cliquez sur le bouton rouge pour lancer la vidéo.</p></div>
-<div class="grid g2" id="g-projets"></div>
-<p class="note">D'autres projets, marques, événements et clips, arrivent bientôt sur le site. En attendant, je vous les montre sur demande, par WhatsApp ou par e-mail.</p>
+<div class="grid g1" id="g-projets"></div>
 </div>
 </section>
 
@@ -335,10 +339,10 @@ a.tile:hover .ph img{transform:scale(1.04)}
 const PROJETS = [
   {img:'gaelle.jpg',      cat:'Clip musical', nom:'Gaëlle',                           txt:'Ti enn rev',                                   video:'https://www.youtube.com/watch?v=xJouloWp5c0'},
   {img:'starboy.jpg',     cat:'Clip musical', nom:'Starboy',                          txt:'Bonto',                                        video:''},
+  {img:'oxyzen.jpg',      cat:'Vidéo réseaux sociaux', nom:'Oxy-zen',                 txt:'Massage et témoignage client.',                video:'', vertical:true},
   {img:'brightfield.jpg', cat:'Événement',    nom:'Brightfield International School', txt:'Graduation Ceremony : la remise des diplômes.', video:''},
   {img:'emilie.jpg',      cat:'Film',         nom:'Émilie & Émilia',                  txt:'Tournage en extérieur, lumière naturelle.',    video:'emilie-emilia.mp4'},
   /* À remettre plus tard (image déjà prête) :
-     {img:'oxyzen.jpg', cat:'Vidéo réseaux sociaux', nom:'Oxy-zen', txt:'Massage et témoignage client, au format vertical.', video:''}  : terminé, dès que la vidéo est postée
      {img:'lux.jpg', cat:'Film de marque', nom:'LUX* x SALT of Palmar', txt:'Circle of Care : interviews, cuisine, spa et plage.', video:''}  : projet interne, seulement avec l'accord de LUX
      Shania, Let's Do It Baby : projet abandonné, ne pas remettre */
 ];
@@ -354,7 +358,8 @@ const tile = (p, i) => {
     ? `<a class="${cls}" data-i="${i}" href="${esc(p.video)}" target="_blank" rel="noopener"><figure style="margin:0">${inner}</figure></a>`
     : `<figure class="${cls}">${inner}</figure>`;
 };
-document.getElementById('g-projets').innerHTML = PROJETS.map(tile).join('');
+document.getElementById('g-projets').innerHTML = PROJETS.map(tile).join('')
+  + '<div class="tile more"><div class="ph"><p><b>Et d\'autres projets à venir</b><span>Marques, événements et clips : je vous les montre sur demande, par WhatsApp ou par e-mail.</span></p></div></div>';
 
 const lb = document.getElementById('lb'), box = document.getElementById('lbbox'), lbx = document.getElementById('lbx');
 const ytId = u => { const m = String(u).match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/); return m ? m[1] : null; };
