@@ -13,11 +13,11 @@
    COLOUR graphite #26282C dominant, gris clair #F1F1F2 en appui, rouge #E3202F en accent (sa charte)
    TYPE Montserrat 800 pour les titres, Montserrat 400/500 pour le texte
    LAYOUT laptop : plan plein cadre, bloc titre graphite ancré en bas à gauche ; téléphone : plan carré puis titre */
-@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(montserrat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(montserrat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(montserrat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(montserrat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(montserrat-latin-800-normal.woff2) format('woff2')}
 :root{color-scheme:dark;--g:#26282C;--g2:#1B1C1F;--g3:#303237;--r:#E3202F;--l:#F1F1F2;--m:#5F6268;--s:#BEC0C4;--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -55,7 +55,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:3px
 @media(max-width:380px){.brand span{display:none}}
 </style>
 <div class="bar">
-<a class="brand" href="#top"><img src="img/logo.png" alt="Logo UP" width="40" height="24"><span>UGO PIERONNE</span></a>
+<a class="brand" href="#top"><img src="logo.png" alt="Logo UP" width="40" height="24"><span>UGO PIERONNE</span></a>
 <nav class="links"><a href="#projets">Projets</a><a href="#marques">Références</a><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#apropos">À propos</a></nav>
 <a class="btn" href="#contact">Me contacter</a>
 </div>
@@ -86,7 +86,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:3px
 @media(max-width:760px){.reel{height:auto;min-height:0;aspect-ratio:1/1}.card{position:relative;width:100%}.shot{max-width:70%}}
 </style>
 <div class="reel" id="reel">
-<img class="on" src="img/lux.jpg" alt="Plan tiré du film LUX* x SALT of Palmar : un chef en cuisine">
+<img class="on" src="lux.jpg" alt="Plan tiré du film LUX* x SALT of Palmar : un chef en cuisine">
 <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i>
 <div class="rec"><b></b><span>REC</span><span id="tc">00:00:00:00</span></div>
 <div class="fmt">4K · 25P</div>
@@ -250,7 +250,7 @@ a.tile:hover .ph img{transform:scale(1.04)}
 @media(max-width:600px){.pts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="in about">
-<img src="img/portrait.jpg" alt="Ugo Pieronne, vidéaste" loading="lazy">
+<img src="portrait.jpg" alt="Ugo Pieronne, vidéaste" loading="lazy">
 <div>
 <h2>Qui je suis</h2>
 <p class="lead">Vidéaste et créateur de contenu, basé à l'île Maurice.</p>
@@ -298,8 +298,8 @@ a.tile:hover .ph img{transform:scale(1.04)}
 <div class="cta"><a class="btn" href="https://wa.me/23059735378" target="_blank" rel="noopener">Écrire sur WhatsApp</a><a class="btn ghost" href="mailto:contact@ugopieronne.com">Envoyer un e-mail</a></div>
 </div>
 <div class="pic">
-<img src="img/evenement.jpg" alt="Ugo Pieronne en tournage lors d'un événement" loading="lazy">
-<div class="id"><img src="img/logo.png" alt="" width="56" height="34"><b>UGO PIERONNE</b><span>VIDEOGRAPHER &amp; CONTENT CREATOR</span><span>BRN I18008492</span></div>
+<img src="evenement.jpg" alt="Ugo Pieronne en tournage lors d'un événement" loading="lazy">
+<div class="id"><img src="logo.png" alt="" width="56" height="34"><b>UGO PIERONNE</b><span>VIDEOGRAPHER &amp; CONTENT CREATOR</span><span>BRN I18008492</span></div>
 </div>
 </div>
 </section>
@@ -319,16 +319,16 @@ a.tile:hover .ph img{transform:scale(1.04)}
 /* Pour ajouter un projet : copie une ligne, change l'image, les textes,
    et colle le lien YouTube ou Vimeo dans video (le bouton lecture apparaît tout seul). */
 const PROJETS = [
-  {groupe:'marques', img:'img/lux.jpg',         cat:'Film de marque',        nom:'LUX* x SALT of Palmar',           txt:'Circle of Care : interviews, cuisine, spa et plage.', video:''},
-  {groupe:'marques', img:'img/brightfield.jpg', cat:'Événement',             nom:'Brightfield International School', txt:'Graduation Ceremony : la remise des diplômes.',       video:''},
-  {groupe:'marques', img:'img/oxyzen.jpg',      cat:'Vidéo réseaux sociaux', nom:'Oxy-zen',                          txt:'Massage et témoignage client, au format vertical.',  video:'', vertical:true},
-  {groupe:'clips',   img:'img/gaelle.jpg',      cat:'Clip musical',          nom:'Gaëlle',                           txt:'Ti enn rev',                                          video:''},
-  {groupe:'clips',   img:'img/starboy.jpg',     cat:'Clip musical',          nom:'Starboy',                          txt:'Bonto',                                               video:''},
+  {groupe:'marques', img:'lux.jpg',         cat:'Film de marque',        nom:'LUX* x SALT of Palmar',           txt:'Circle of Care : interviews, cuisine, spa et plage.', video:''},
+  {groupe:'marques', img:'brightfield.jpg', cat:'Événement',             nom:'Brightfield International School', txt:'Graduation Ceremony : la remise des diplômes.',       video:''},
+  {groupe:'marques', img:'oxyzen.jpg',      cat:'Vidéo réseaux sociaux', nom:'Oxy-zen',                          txt:'Massage et témoignage client, au format vertical.',  video:'', vertical:true},
+  {groupe:'clips',   img:'gaelle.jpg',      cat:'Clip musical',          nom:'Gaëlle',                           txt:'Ti enn rev',                                          video:''},
+  {groupe:'clips',   img:'starboy.jpg',     cat:'Clip musical',          nom:'Starboy',                          txt:'Bonto',                                               video:''},
   /* Shania, Let's Do It Baby : à remettre quand le clip sera sorti */
-  {groupe:'clips',   img:'img/emilie.jpg',      cat:'Film',                  nom:'Émilie & Émilia',                  txt:'Tournage en extérieur, lumière naturelle.',           video:''},
+  {groupe:'clips',   img:'emilie.jpg',      cat:'Film',                  nom:'Émilie & Émilia',                  txt:'Tournage en extérieur, lumière naturelle.',           video:''},
 ];
 /* Les plans qui défilent dans le viseur, en haut du site */
-const BANDE_DEMO = ['img/lux.jpg','img/gaelle.jpg','img/starboy.jpg','img/brightfield.jpg','img/emilie.jpg'];
+const BANDE_DEMO = ['lux.jpg','gaelle.jpg','starboy.jpg','brightfield.jpg','emilie.jpg'];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tile = p => {
