@@ -26,6 +26,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
+p,li,summary,.lead,.sub,.cap span{text-wrap:pretty}
 h1,h2,h3,.wide{margin:0;font-family:var(--wide);font-stretch:125%;font-weight:700;line-height:1.02;letter-spacing:-.005em;text-transform:uppercase;text-wrap:balance}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
 .sec{padding:clamp(54px,6.4vw,96px) 0}
@@ -92,10 +93,10 @@ html.intro-on .bg{transform:scale(1.08)}
 <div class="top"><a href="#top" aria-label="Accueil"><img src="logo.png" alt="UP, Ugo Pieronne" width="43" height="26"></a><a href="https://wa.me/23059735378" target="_blank" rel="noopener"><span>Contact</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 <div class="in">
 <span class="label">Ugo Pieronne · Vidéaste</span>
-<h1>Et si vos vidéos faisaient enfin la différence ?</h1>
-<p class="sub">Vous souhaitez vous lancer dans la vidéo ou donner un nouvel élan à vos contenus actuels ? Je vous accompagne de la conception à la réalisation pour créer des vidéos qui valorisent votre marque et captent l'attention.</p>
+<h1>Et si vos vidéos faisaient enfin la&nbsp;différence&nbsp;?</h1>
+<p class="sub">Vous souhaitez vous lancer dans la vidéo ou donner un nouvel élan à vos contenus actuels&nbsp;? Je vous accompagne de la conception à la réalisation pour créer des vidéos qui valorisent votre marque et captent&nbsp;l'attention.</p>
 <a class="pill" href="#realisations">Découvrir les réalisations<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-<div class="stats"><div><b>+20</b><span>marques accompagnées</span></div><div><b>+20 M</b><span>de vues cumulées</span></div><div><b>24h</b><span>pour vous répondre</span></div></div>
+<div class="stats"><div><b>+20</b><span>marques accompagnées</span></div><div><b>+20&nbsp;M</b><span>de vues cumulées</span></div><div><b>24h</b><span>pour vous répondre</span></div></div>
 </div>
 
 </header>
@@ -124,14 +125,13 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:scale(1.0
 @media(max-width:900px){.rail{grid-auto-columns:72%;gap:18px}}
 @media(max-width:560px){.rail{grid-auto-columns:86%}.nav2{display:none}.play{height:36px;padding:0 12px 0 10px;font-size:10.5px;right:12px;bottom:12px}.cap{right:140px;left:16px;bottom:14px}}
 </style>
-<div class="wrap head"><div><span class="eyebrow">Mes réalisations</span><h2 class="title">Vos vidéos doivent faire plus que simplement exister.</h2><p class="lead">Chaque marque a quelque chose à raconter. Mon rôle est de trouver la bonne approche pour mettre en valeur votre activité, vos produits ou vos services à travers des vidéos pensées pour votre communication.</p><p class="lead">Découvrez quelques projets réalisés pour différentes marques et entreprises.</p></div><div class="nav2"><button type="button" id="prev" aria-label="Projets précédents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Projets suivants"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
+<div class="wrap head"><div><span class="eyebrow">Mes réalisations</span><h2 class="title">Vos vidéos doivent faire plus que simplement&nbsp;exister.</h2><p class="lead">Chaque marque a quelque chose à raconter. Mon rôle est de trouver la bonne approche pour mettre en valeur votre activité, vos produits ou vos services à travers des vidéos pensées pour votre&nbsp;communication.</p><p class="lead">Découvrez quelques projets réalisés pour différentes marques et&nbsp;entreprises.</p></div><div class="nav2"><button type="button" id="prev" aria-label="Projets précédents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Projets suivants"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
 <div class="rail" id="rail" tabindex="0" aria-label="Réalisations, faites défiler"></div>
 </section>
 
 <section class="sec" id="methode">
 <style>
-.meth{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
-.meth .shot{position:sticky;top:40px}
+.meth{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
 .shot{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#111;border:1px solid rgba(255,255,255,.06)}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,2.8vw,40px) clamp(24px,3vw,48px);margin-top:clamp(28px,3vw,42px)}
@@ -140,19 +140,19 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:scale(1.0
 .steps p{margin:0;color:var(--mute);font-size:15px;line-height:1.55}
 .meth-cta{margin-top:clamp(28px,3vw,40px)}
 @media(max-width:860px){.meth{grid-template-columns:minmax(0,1fr)}.meth .shot{aspect-ratio:1/1;max-width:560px}}
-@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="wrap meth">
 <figure class="shot"><img src="ugo-casquette.jpg" alt="Ugo Pieronne en tournage, casquette blanche, derrière sa caméra" width="880" height="1100" loading="lazy"></figure>
 <div>
-<span class="eyebrow">Comment ça se passe ?</span>
-<h2 class="title">Vous n'avez pas besoin de savoir comment réaliser votre vidéo.</h2>
-<p class="lead">De la première idée à la livraison finale, je vous accompagne à chaque étape pour transformer votre projet en vidéo.</p>
+<span class="eyebrow">Comment ça se passe&nbsp;?</span>
+<h2 class="title">Vous n'avez pas besoin de savoir comment réaliser votre&nbsp;vidéo.</h2>
+<p class="lead">De la première idée à la livraison finale, je vous accompagne à chaque étape pour transformer votre projet en&nbsp;vidéo.</p>
 <div class="steps">
-<div><em>01</em><h3>Idée &amp; préparation</h3><p>Vous avez déjà une idée ? Nous la développons ensemble. Vous ne savez pas encore quoi faire ? Je vous propose un concept, un angle et un script adaptés à votre activité et à vos objectifs.</p></div>
-<div><em>02</em><h3>Tournage</h3><p>Je m'occupe de la réalisation et du matériel nécessaire. Je vous guide pendant le tournage pour obtenir les images dont nous avons besoin, même si vous n'avez jamais été devant une caméra.</p></div>
-<div><em>03</em><h3>Montage</h3><p>Je sélectionne les meilleures images et travaille le rythme, le son et les couleurs pour donner vie à votre vidéo et retenir l'attention.</p></div>
-<div><em>04</em><h3>Livraison</h3><p>La première version vous est transmise pour validation. Vous pouvez ensuite me faire part de vos retours afin que je réalise les ajustements prévus avant la livraison finale.</p></div>
+<div><em>01</em><h3>Idée &amp;&nbsp;préparation</h3><p>Vous avez déjà une idée&nbsp;? Nous la développons ensemble. Vous ne savez pas encore quoi faire&nbsp;? Je vous propose un concept, un angle et un script adaptés à votre activité et à vos&nbsp;objectifs.</p></div>
+<div><em>02</em><h3>Tournage</h3><p>Je m'occupe de la réalisation et du matériel nécessaire. Je vous guide pendant le tournage pour obtenir les images dont nous avons besoin, même si vous n'avez jamais été devant une&nbsp;caméra.</p></div>
+<div><em>03</em><h3>Montage</h3><p>Je sélectionne les meilleures images et travaille le rythme, le son et les couleurs pour donner vie à votre vidéo et retenir&nbsp;l'attention.</p></div>
+<div><em>04</em><h3>Livraison</h3><p>La première version vous est transmise pour validation. Vous pouvez ensuite me faire part de vos retours afin que je réalise les ajustements prévus avant la livraison&nbsp;finale.</p></div>
 </div>
 <a class="pill meth-cta" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20voudrais%20vous%20pr%C3%A9senter%20mon%20projet%20vid%C3%A9o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Présenter mon projet</a>
 </div>
@@ -176,7 +176,7 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:scale(1.0
 @keyframes slide{to{transform:translateX(calc(-50% - 7px))}}
 @media (prefers-reduced-motion:reduce){.track{width:auto;flex-wrap:wrap;padding:0 max(5vw,18px)}.track span:nth-child(n+16){display:none}.marq{-webkit-mask-image:none;mask-image:none}.marq+.marq{display:none}}
 </style>
-<div class="wrap"><span class="eyebrow">Ils m'ont fait confiance</span><h2 class="title">Vous voulez savoir à qui vous confiez votre image ?</h2><p class="lead">La confiance se construit à travers les projets réalisés. Des marques, des entreprises et des organisations m'ont déjà confié la création de leurs vidéos pour valoriser leur activité et leur communication.</p></div>
+<div class="wrap"><span class="eyebrow">Ils m'ont fait confiance</span><h2 class="title">Vous voulez savoir à qui vous confiez votre&nbsp;image&nbsp;?</h2><p class="lead">La confiance se construit à travers les projets réalisés. Des marques, des entreprises et des organisations m'ont déjà confié la création de leurs vidéos pour valoriser leur activité et leur&nbsp;communication.</p></div>
 <div class="marq"><div class="track" id="t1"></div></div>
 <div class="marq"><div class="track rev" id="t2"></div></div>
 </section>
@@ -196,13 +196,13 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:scale(1.0
 </style>
 <div class="wrap">
 <span class="eyebrow">FAQ</span>
-<h2 class="title">Vous avez encore quelques questions avant de vous lancer ?</h2>
+<h2 class="title">Vous avez encore quelques questions avant de vous&nbsp;lancer&nbsp;?</h2>
 <div class="faq">
-<details><summary>Où réalisez-vous les tournages ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Je réalise des vidéos partout à l'île Maurice et à l'étranger.</p></div></details>
-<details><summary>Quels sont vos tarifs ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Pour les vidéos destinées aux réseaux sociaux, plusieurs forfaits sont proposés pour répondre à différents besoins et budgets. Ils constituent une première base : nous échangeons ensuite sur votre projet et vos objectifs afin de déterminer la solution la plus adaptée.</p><p>Pour les demandes spécifiques, une prestation sur mesure peut également être proposée.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20souhaite%20consulter%20vos%20tarifs%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Consulter les tarifs 2027</a></div></details>
-<details><summary>Je n'ai pas encore d'idée précise pour ma vidéo. Est-ce un problème ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Pas du tout. Je peux vous accompagner dans la recherche d'idées, la création du concept et l'écriture du script. Nous définissons ensemble l'approche la plus adaptée à votre activité et à ce que vous souhaitez communiquer.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20j%27ai%20une%20id%C3%A9e%20de%20vid%C3%A9o%20%C3%A0%20vous%20partager." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Partager mon idée</a></div></details>
-<details><summary>Quels sont les délais de livraison ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>La première version est généralement livrée sous 3 à 5 jours ouvrés après le tournage. Vous me transmettez vos retours en une seule liste, puis je réalise les ajustements prévus.</p></div></details>
-<details><summary>Proposez-vous des collaborations mensuelles ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Oui. Si vous avez besoin de vidéos régulièrement, nous pouvons mettre en place un accompagnement mensuel. Selon vos besoins, il peut comprendre la production vidéo ou aller plus loin avec la conception des idées et des contenus.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20souhaite%20discuter%20d%27un%20accompagnement%20mensuel." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Discuter d'un accompagnement</a></div></details>
+<details><summary>Où réalisez-vous les&nbsp;tournages&nbsp;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Je réalise des vidéos partout à l'île Maurice et à&nbsp;l'étranger.</p></div></details>
+<details><summary>Quels sont vos&nbsp;tarifs&nbsp;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Pour les vidéos destinées aux réseaux sociaux, plusieurs forfaits sont proposés pour répondre à différents besoins et budgets. Ils constituent une première base&nbsp;: nous échangeons ensuite sur votre projet et vos objectifs afin de déterminer la solution la plus&nbsp;adaptée.</p><p>Pour les demandes spécifiques, une prestation sur mesure peut également être&nbsp;proposée.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20souhaite%20consulter%20vos%20tarifs%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Consulter les tarifs 2027</a></div></details>
+<details><summary>Je n'ai pas encore d'idée précise pour ma vidéo. Est-ce un&nbsp;problème&nbsp;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Pas du tout. Je peux vous accompagner dans la recherche d'idées, la création du concept et l'écriture du script. Nous définissons ensemble l'approche la plus adaptée à votre activité et à ce que vous souhaitez&nbsp;communiquer.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20j%27ai%20une%20id%C3%A9e%20de%20vid%C3%A9o%20%C3%A0%20vous%20partager." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Partager mon idée</a></div></details>
+<details><summary>Quels sont les délais de&nbsp;livraison&nbsp;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>La première version est généralement livrée sous 3 à 5 jours ouvrés après le tournage. Vous me transmettez vos retours en une seule liste, puis je réalise les ajustements&nbsp;prévus.</p></div></details>
+<details><summary>Proposez-vous des collaborations&nbsp;mensuelles&nbsp;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans"><p>Oui. Si vous avez besoin de vidéos régulièrement, nous pouvons mettre en place un accompagnement mensuel. Selon vos besoins, il peut comprendre la production vidéo ou aller plus loin avec la conception des idées et des&nbsp;contenus.</p><a class="btn-s" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20souhaite%20discuter%20d%27un%20accompagnement%20mensuel." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Discuter d'un accompagnement</a></div></details>
 </div>
 </div>
 </section>
@@ -233,8 +233,8 @@ a.item:hover .play{background:var(--r);border-color:var(--r);transform:scale(1.0
 <div class="wrap">
 <div class="endg">
 <div>
-<h2>Et si on donnait vie à votre prochaine vidéo ?</h2>
-<p class="lead end-lead">Vous avez déjà un projet en tête ou vous souhaitez simplement échanger sur vos besoins ? Présentez-moi votre activité et ce que vous aimeriez réaliser. Nous verrons ensemble comment donner vie à votre projet.</p>
+<h2>Et si on donnait vie à votre prochaine&nbsp;vidéo&nbsp;?</h2>
+<p class="lead end-lead">Vous avez déjà un projet en tête ou vous souhaitez simplement échanger sur vos besoins&nbsp;? Présentez-moi votre activité et ce que vous aimeriez réaliser. Nous verrons ensemble comment donner vie à votre&nbsp;projet.</p>
 <div class="ctas"><a class="pill" href="https://wa.me/23059735378?text=Bonjour%20Ugo%2C%20je%20voudrais%20vous%20parler%20de%20mon%20projet%20vid%C3%A9o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5Z"/></svg>Envoyer ma demande</a></div>
 <div class="coords"><a href="mailto:contact@ugopieronne.com?subject=Projet%20vid%C3%A9o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>contact@ugopieronne.com</a><a href="tel:+23059735378"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+230 5973 5378</a></div>
 </div>
